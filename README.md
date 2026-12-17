@@ -15,9 +15,12 @@ Hardware for the beaglebone black --> stm32 --> LED light strip project
 ### LEDs
 
 ### 5V Reg
-
+The light strip required for the 
 ### 3V3 Reg
 
 ### RF Network
+Following the design from ST's Nucleo board and their application note about 
+Antenna -> 50Ohm matching network -> band filter -> PI filter 
+
 
 ### USB
